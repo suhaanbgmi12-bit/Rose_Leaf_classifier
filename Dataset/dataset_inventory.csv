@@ -1,0 +1,225 @@
+idx,filename,folder,assigned_label,visual_notes,blur_score,width,height,is_exact_duplicate,duplicate_of,leaf_group_id
+1,photo_1_2026-12-08_17-45-24.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),348.59,576,1280,No,,single_1
+2,photo_2_2026-12-08_17-45-24.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),433.31,576,1280,No,,single_2
+3,photo_3_2026-12-08_17-45-24.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),239.0,576,1280,No,,single_3
+4,photo_4_2026-12-08_17-45-24.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",532.65,576,1280,No,,cluster_spot_4_8
+5,photo_5_2026-12-08_17-45-24.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",4460.28,576,1280,No,,single_5
+6,photo_6_2026-12-08_17-45-24.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1224.02,576,1280,No,,single_6
+7,photo_7_2026-12-08_17-45-24.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",927.26,576,1280,No,,single_7
+8,photo_8_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",495.94,576,1280,No,,cluster_spot_4_8
+9,photo_9_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1540.4,576,1280,No,,single_9
+10,photo_10_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,440.25,576,1280,No,,single_10
+11,photo_11_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1596.18,576,1280,No,,single_11
+12,photo_12_2026-12-08_17-45-25.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),166.06,576,1280,No,,single_12
+13,photo_13_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",262.6,576,1280,No,,single_13
+14,photo_14_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,84.5,576,1280,No,,single_14
+15,photo_15_2026-12-08_17-45-25.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),211.89,576,1280,No,,single_15
+16,photo_16_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,650.73,576,1280,No,,single_16
+17,photo_17_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",290.51,576,1280,No,,single_17
+18,photo_18_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",306.35,576,1280,No,,single_18
+19,photo_19_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",314.83,576,1280,No,,single_19
+20,photo_20_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",535.01,576,1280,No,,single_20
+21,photo_21_2026-12-08_17-45-25.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),814.53,576,1280,No,,single_21
+22,photo_22_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1123.15,576,1280,No,,single_22
+23,photo_23_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,539.54,576,1280,No,,single_23
+24,photo_24_2026-12-08_17-45-25.jpg,Excluded_Duplicates_and_Proof,Excluded_GeoProof,Copy of geo-tagged plant overview image (Geo_Tagged_Proof),739.06,960,1280,No,,single_24
+25,photo_25_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1676.5,576,1280,No,,single_25
+26,photo_26_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,354.41,576,1280,No,,single_26
+27,photo_27_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,854.23,576,1280,No,,single_27
+28,photo_28_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,244.74,576,1280,No,,single_28
+29,photo_29_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,540.74,576,1280,No,,single_29
+30,photo_30_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1174.16,576,1280,No,,single_30
+31,photo_31_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,2353.13,576,1280,No,,single_31
+32,photo_32_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1112.31,576,1280,No,,single_32
+33,photo_33_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,57.08,576,1280,No,,single_33
+34,photo_34_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,541.26,576,1280,No,,single_34
+35,photo_35_2026-12-08_17-45-25.jpg,Uncertain,Uncertain_Blurry,Low sharpness / out-of-focus leaf capture (blur=51.12),51.12,576,1280,No,,single_35
+36,photo_36_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),200.53,576,1280,No,,single_36
+37,photo_37_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,463.37,576,1280,No,,single_37
+38,photo_38_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),410.23,576,1280,No,,single_38
+39,photo_39_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),475.46,576,1280,No,,single_39
+40,photo_40_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",551.47,576,1280,No,,single_40
+41,photo_41_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",346.51,576,1280,No,,single_41
+42,photo_42_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",149.44,576,1280,No,,cluster_dried_42_43
+43,photo_43_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",93.97,576,1280,No,,cluster_dried_42_43
+44,photo_44_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",458.23,576,1280,No,,single_44
+45,photo_45_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),131.39,576,1280,No,,cluster_red_45_46
+46,photo_46_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),95.61,576,1280,No,,cluster_red_45_46
+47,photo_47_2026-12-08_17-45-25.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),780.21,576,1280,No,,single_47
+48,photo_48_2026-12-08_17-45-25.jpg,Uncertain,Uncertain_Ambiguous,Faint surface dust or minor edge mark (kept separate for manual review),570.09,576,1280,No,,single_48
+49,photo_49_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",133.48,576,1280,No,,single_49
+50,photo_50_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",301.34,576,1280,No,,single_50
+51,photo_51_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1797.48,576,1280,No,,single_51
+52,photo_52_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,763.76,576,1280,No,,single_52
+53,photo_53_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1355.28,576,1280,No,,single_53
+54,photo_54_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,222.7,576,1280,No,,single_54
+55,photo_55_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,514.12,576,1280,No,,single_55
+56,photo_56_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,487.28,576,1280,No,,single_56
+57,photo_57_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",734.55,576,1280,No,,cluster_spot_57_58
+58,photo_58_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",646.58,576,1280,No,,cluster_spot_57_58
+59,photo_59_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1247.31,576,1280,No,,cluster_mildew_59_60
+60,photo_60_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",81.57,576,1280,No,,cluster_mildew_59_60
+61,photo_61_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1057.63,576,1280,No,,single_61
+62,photo_62_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),166.1,576,1280,No,,single_62
+63,photo_63_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,210.41,576,1280,No,,single_63
+64,photo_64_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,557.98,576,1280,No,,single_64
+65,photo_65_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),241.31,576,1280,No,,single_65
+66,photo_66_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,433.83,576,1280,No,,single_66
+67,photo_67_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",587.69,576,1280,No,,cluster_tip_67_68
+68,photo_68_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",134.53,576,1280,No,,cluster_tip_67_68
+69,photo_69_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",457.35,576,1280,No,,single_69
+70,photo_70_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",345.04,576,1280,No,,cluster_spots_70_71
+71,photo_71_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",535.57,576,1280,No,,cluster_spots_70_71
+72,photo_72_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,383.32,576,1280,No,,single_72
+73,photo_73_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),535.23,576,1280,No,,single_73
+74,photo_74_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,112.59,576,1280,No,,single_74
+75,photo_75_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1240.01,576,1280,No,,cluster_tip_75_76
+76,photo_76_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",188.2,576,1280,No,,cluster_tip_75_76
+77,photo_77_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,148.22,576,1280,No,,single_77
+78,photo_78_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),724.29,576,1280,No,,cluster_red_78_80
+79,photo_79_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),811.91,576,1280,No,,cluster_red_78_80
+80,photo_80_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),486.0,576,1280,No,,cluster_red_78_80
+81,photo_81_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1254.16,576,1280,No,,single_81
+82,photo_82_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,208.58,576,1280,No,,single_82
+83,photo_83_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",194.87,576,1280,No,,single_83
+84,photo_84_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",494.26,576,1280,No,,single_84
+85,photo_85_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,754.76,576,1280,No,,single_85
+86,photo_86_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",801.18,576,1280,No,,single_86
+87,photo_87_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",56.0,576,1280,No,,single_87
+88,photo_88_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),364.96,576,1280,No,,single_88
+89,photo_89_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1232.5,576,1280,No,,single_89
+90,photo_90_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",428.64,576,1280,No,,single_90
+91,photo_91_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1024.1,576,1280,No,,single_91
+92,photo_92_2026-12-08_17-45-25.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,495.47,576,1280,No,,single_92
+93,photo_93_2026-12-08_17-45-25.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1925.98,576,1280,No,,single_93
+94,photo_94_2026-12-08_17-45-25.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),203.01,576,1280,No,,single_94
+95,photo_1_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",514.46,576,1280,No,,single_95
+96,photo_2_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",173.55,576,1280,No,,cluster_under_96_99
+97,photo_3_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),305.11,576,1280,No,,cluster_red_97_98
+98,photo_4_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),139.68,576,1280,No,,cluster_red_97_98
+99,photo_5_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",135.66,576,1280,No,,cluster_under_96_99
+100,photo_6_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),201.42,576,1280,No,,single_100
+101,photo_7_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),167.66,576,1280,No,,cluster_red_101_102
+102,photo_8_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),95.53,576,1280,No,,cluster_red_101_102
+103,photo_9_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",305.98,576,1280,No,,single_103
+104,photo_10_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,465.25,576,1280,No,,single_104
+105,photo_11_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),141.21,576,1280,No,,single_105
+106,photo_12_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",419.59,576,1280,No,,single_106
+107,photo_13_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,256.56,576,1280,No,,single_107
+108,photo_14_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),67.84,576,1280,No,,single_108
+109,photo_15_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),472.06,576,1280,No,,single_109
+110,photo_16_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",330.33,576,1280,No,,single_110
+111,photo_17_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),80.88,576,1280,No,,single_111
+112,photo_18_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",59.62,576,1280,No,,cluster_dead_112_115
+113,photo_19_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),141.21,1280,576,No,,cluster_red_113_114
+114,photo_20_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),168.93,1280,576,No,,cluster_red_113_114
+115,photo_21_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",59.97,576,1280,No,,cluster_dead_112_115
+116,photo_22_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),111.75,576,1280,No,,single_116
+117,photo_23_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,596.06,576,1280,No,,single_117
+118,photo_24_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),191.79,576,1280,No,,single_118
+119,photo_25_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",578.72,576,1280,No,,single_119
+120,photo_26_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),100.5,576,1280,No,,single_120
+121,photo_27_2026-12-08_17-46-03.jpg,Uncertain,Uncertain_Blurry,Low sharpness / out-of-focus leaf capture (blur=52.29),52.29,1280,576,No,,single_121
+122,photo_28_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),161.25,576,1280,No,,single_122
+123,photo_29_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),146.79,576,1280,No,,single_123
+124,photo_30_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,67.08,576,1280,No,,single_124
+125,photo_31_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",272.65,576,1280,No,,single_125
+126,photo_32_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,136.26,576,1280,No,,single_126
+127,photo_33_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),168.46,576,1280,No,,single_127
+128,photo_34_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),66.16,576,1280,No,,single_128
+129,photo_35_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),75.88,576,1280,No,,single_129
+130,photo_36_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",553.06,576,1280,No,,single_130
+131,photo_37_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),243.82,576,1280,No,,single_131
+132,photo_38_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,111.31,576,1280,No,,single_132
+133,photo_39_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,137.51,576,1280,No,,single_133
+134,photo_40_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,204.99,576,1280,No,,cluster_green_134_135
+135,photo_41_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,167.29,576,1280,No,,cluster_green_134_135
+136,photo_42_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",77.45,576,1280,No,,single_136
+137,photo_43_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",116.46,576,1280,No,,single_137
+138,photo_44_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",329.45,576,1280,No,,single_138
+139,photo_45_2026-12-08_17-46-03.jpg,Uncertain,Uncertain_Blurry,Low sharpness / out-of-focus leaf capture (blur=30.02),30.02,576,1280,No,,single_139
+140,photo_46_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),137.54,576,1280,No,,single_140
+141,photo_47_2026-12-08_17-46-03.jpg,Uncertain,Uncertain_Blurry,Low sharpness / out-of-focus leaf capture (blur=46.19),46.19,576,1280,No,,single_141
+142,photo_48_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,72.26,576,1280,No,,single_142
+143,photo_49_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,333.24,576,1280,No,,single_143
+144,photo_50_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,61.69,576,1280,No,,single_144
+145,photo_51_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,368.44,576,1280,No,,single_145
+146,photo_52_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",486.01,576,1280,No,,single_146
+147,photo_53_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",65.05,576,1280,No,,single_147
+148,photo_54_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),639.97,576,1280,No,,single_148
+149,photo_55_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,77.25,576,1280,No,,single_149
+150,photo_56_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",211.74,576,1280,No,,single_150
+151,photo_57_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",2990.96,576,1280,No,,single_151
+152,photo_58_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,399.63,576,1280,No,,single_152
+153,photo_59_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,267.77,576,1280,No,,single_153
+154,photo_60_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,390.85,576,1280,No,,single_154
+155,photo_61_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,684.43,576,1280,No,,single_155
+156,photo_62_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,571.71,576,1280,No,,single_156
+157,photo_63_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1516.91,576,1280,No,,single_157
+158,photo_64_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1472.19,576,1280,No,,single_158
+159,photo_65_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",554.07,576,1280,No,,single_159
+160,photo_66_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",339.38,576,1280,No,,single_160
+161,photo_67_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),672.59,576,1280,No,,single_161
+162,photo_68_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),205.05,576,1280,No,,single_162
+163,photo_69_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,725.08,576,1280,No,,single_163
+164,photo_70_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),133.67,576,1280,No,,cluster_red_164_165
+165,photo_71_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),188.31,576,1280,No,,cluster_red_164_165
+166,photo_72_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),115.09,576,1280,No,,single_166
+167,photo_73_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",755.95,576,1280,No,,single_167
+168,photo_74_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",339.58,576,1280,No,,single_168
+169,photo_75_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1717.65,576,1280,No,,single_169
+170,photo_76_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,983.13,576,1280,No,,single_170
+171,photo_77_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",695.69,576,1280,No,,single_171
+172,photo_78_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,274.73,576,1280,No,,single_172
+173,photo_79_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",757.74,576,1280,No,,cluster_under_173_174
+174,photo_80_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",384.03,576,1280,No,,cluster_under_173_174
+175,photo_81_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",928.74,576,1280,No,,single_175
+176,photo_82_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,482.21,576,1280,No,,single_176
+177,photo_83_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,1076.45,576,1280,No,,single_177
+178,photo_84_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,648.51,576,1280,No,,single_178
+179,photo_85_2026-12-08_17-46-03.jpg,Uncertain,Uncertain_YellowSenescence,Uniformly yellow leaf without clear lesions (kept separate for manual review),393.23,576,1280,No,,single_179
+180,photo_86_2026-12-08_17-46-03.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",101.12,576,1280,No,,single_180
+181,photo_87_2026-12-08_17-46-03.jpg,Uncertain,Uncertain_YellowSenescence,Uniformly yellow leaf without clear lesions (kept separate for manual review),130.08,576,1280,No,,single_181
+182,photo_88_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,157.54,576,1280,No,,single_182
+183,photo_89_2026-12-08_17-46-03.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,719.51,576,1280,No,,single_183
+184,photo_90_2026-12-08_17-46-03.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),640.52,576,1280,No,,single_184
+185,photo_91_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_1_2026-12-08_17-45-24.jpg,348.59,576,1280,Yes,photo_1_2026-12-08_17-45-24.jpg,single_185
+186,photo_92_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_2_2026-12-08_17-45-24.jpg,433.31,576,1280,Yes,photo_2_2026-12-08_17-45-24.jpg,single_186
+187,photo_93_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_3_2026-12-08_17-45-24.jpg,239.0,576,1280,Yes,photo_3_2026-12-08_17-45-24.jpg,single_187
+188,photo_94_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_4_2026-12-08_17-45-24.jpg,532.65,576,1280,Yes,photo_4_2026-12-08_17-45-24.jpg,single_188
+189,photo_95_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_5_2026-12-08_17-45-24.jpg,4460.28,576,1280,Yes,photo_5_2026-12-08_17-45-24.jpg,single_189
+190,photo_96_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_6_2026-12-08_17-45-24.jpg,1224.02,576,1280,Yes,photo_6_2026-12-08_17-45-24.jpg,single_190
+191,photo_97_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_7_2026-12-08_17-45-24.jpg,927.26,576,1280,Yes,photo_7_2026-12-08_17-45-24.jpg,single_191
+192,photo_98_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_8_2026-12-08_17-45-25.jpg,495.94,576,1280,Yes,photo_8_2026-12-08_17-45-25.jpg,single_192
+193,photo_99_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_9_2026-12-08_17-45-25.jpg,1540.4,576,1280,Yes,photo_9_2026-12-08_17-45-25.jpg,single_193
+194,photo_100_2026-12-08_17-46-03.jpg,Excluded_Duplicates_and_Proof,Excluded_Duplicate,Exact MD5 duplicate of photo_10_2026-12-08_17-45-25.jpg,440.25,576,1280,Yes,photo_10_2026-12-08_17-45-25.jpg,single_194
+195,photo_1_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),456.08,576,1280,No,,cluster_red_195_202
+196,photo_2_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),356.68,576,1280,No,,cluster_red_195_202
+197,photo_3_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),307.58,576,1280,No,,cluster_red_195_202
+198,photo_4_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),117.43,1280,576,No,,cluster_red_195_202
+199,photo_5_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),628.22,576,1280,No,,cluster_red_195_202
+200,photo_6_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),644.64,576,1280,No,,cluster_red_195_202
+201,photo_7_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),74.36,1280,576,No,,cluster_red_195_202
+202,photo_8_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),232.41,1280,576,No,,cluster_red_195_202
+203,photo_9_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",616.84,1280,576,No,,single_203
+204,photo_10_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",1825.57,1280,576,No,,single_204
+205,photo_11_2026-12-08_17-46-14.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,132.0,1280,576,No,,single_205
+206,photo_12_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),293.98,1280,576,No,,single_206
+207,photo_13_2026-12-08_17-46-14.jpg,Uncertain,Uncertain_Blurry,Low sharpness / out-of-focus leaf capture (blur=35.61),35.61,1280,576,No,,single_207
+208,photo_14_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",369.71,576,1280,No,,single_208
+209,photo_15_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",769.32,576,1280,No,,single_209
+210,photo_16_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",587.11,576,1280,No,,single_210
+211,photo_17_2026-12-08_17-46-14.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,763.09,576,1280,No,,single_211
+212,photo_18_2026-12-08_17-46-14.jpg,Healthy,Healthy,Clean young reddish/purple-edged rose flush leaf (normal anthocyanin pigment),174.65,576,1280,No,,single_212
+213,photo_19_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",126.24,1280,576,No,,cluster_blight_213_214
+214,photo_20_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",437.7,1280,576,No,,cluster_blight_213_214
+215,photo_21_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",386.3,1280,576,No,,cluster_mildew_215_216
+216,photo_22_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",223.93,1280,576,No,,cluster_mildew_215_216
+217,photo_23_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",292.93,1280,576,No,,single_217
+218,photo_24_2026-12-08_17-46-14.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,769.49,576,1280,No,,single_218
+219,photo_25_2026-12-08_17-46-14.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,220.42,1280,576,No,,cluster_green_219_220
+220,photo_26_2026-12-08_17-46-14.jpg,Healthy,Healthy,Visibly clean green rose leaf without spots or lesions,789.07,1280,576,No,,cluster_green_219_220
+221,photo_27_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",248.38,576,1280,No,,single_221
+222,photo_28_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",160.32,576,1280,No,,single_222
+223,photo_29_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",605.19,576,1280,No,,single_223
+224,photo_30_2026-12-08_17-46-14.jpg,Unhealthy,Unhealthy,"Visible spots, powdery coating, tip necrosis, chlorosis, or dried/damaged tissue",725.35,576,1280,No,,single_224

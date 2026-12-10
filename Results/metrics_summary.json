@@ -1,0 +1,108 @@
+{
+  "image_size": [
+    160,
+    160
+  ],
+  "batch_size": 16,
+  "max_epochs": 35,
+  "epochs_trained": 28,
+  "learning_rate": 0.0005,
+  "optimizer": "Adam",
+  "loss_function": "binary_crossentropy",
+  "positive_class": "Unhealthy (1)",
+  "negative_class": "Healthy (0)",
+  "training_seconds": 159.9,
+  "dataset_counts": {
+    "total_curated": 199,
+    "healthy_total": 115,
+    "unhealthy_total": 84,
+    "train_total": 132,
+    "train_healthy": 76,
+    "train_unhealthy": 56,
+    "val_total": 33,
+    "val_healthy": 19,
+    "val_unhealthy": 14,
+    "test_total": 34,
+    "test_healthy": 20,
+    "test_unhealthy": 14
+  },
+  "metrics": {
+    "training_accuracy": 0.9621,
+    "training_loss": 0.1772,
+    "validation_accuracy": 0.8182,
+    "validation_loss": 0.3607,
+    "testing_accuracy": 0.8529,
+    "testing_loss": 0.3569,
+    "precision_unhealthy": 0.9091,
+    "recall_unhealthy": 0.7143,
+    "f1_score_unhealthy": 0.8,
+    "confusion_matrix": [
+      [
+        19,
+        1
+      ],
+      [
+        4,
+        10
+      ]
+    ]
+  },
+  "classification_report": "              precision    recall  f1-score   support\n\n     Healthy     0.8261    0.9500    0.8837        20\n   Unhealthy     0.9091    0.7143    0.8000        14\n\n    accuracy                         0.8529        34\n   macro avg     0.8676    0.8321    0.8419        34\nweighted avg     0.8603    0.8529    0.8492        34\n",
+  "model_summary": "Model: \"RoseLeafCNN\"\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 Layer (type)                    \u2502 Output Shape           \u2502       Param # \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 input_layer (InputLayer)        \u2502 (None, 160, 160, 3)    \u2502             0 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 mobilenet_rescale (Rescaling)   \u2502 (None, 160, 160, 3)    \u2502             0 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 mobilenetv2_1.00_160            \u2502 (None, 5, 5, 1280)     \u2502     2,257,984 \u2502\n\u2502 (Functional)                    \u2502                        \u2502               \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 conv_head (Conv2D)              \u2502 (None, 5, 5, 128)      \u2502     1,474,688 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 pool_head (MaxPooling2D)        \u2502 (None, 2, 2, 128)      \u2502             0 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 flatten (Flatten)               \u2502 (None, 512)            \u2502             0 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 dropout_1 (Dropout)             \u2502 (None, 512)            \u2502             0 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 dense_1 (Dense)                 \u2502 (None, 64)             \u2502        32,832 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 dropout_2 (Dropout)             \u2502 (None, 64)             \u2502             0 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 output_layer (Dense)            \u2502 (None, 1)              \u2502            65 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n Total params: 6,780,741 (25.87 MB)\n Trainable params: 1,507,585 (5.75 MB)\n Non-trainable params: 2,257,984 (8.61 MB)\n Optimizer params: 3,015,172 (11.50 MB)\n",
+  "sample_test_predictions": [
+    {
+      "filename": "photo_23_2026-12-08_17-45-25.jpg",
+      "actual_label": "Healthy",
+      "predicted_label": "Unhealthy",
+      "confidence_pct": 73.78,
+      "prob_unhealthy": 0.7378,
+      "correct": false,
+      "image_path": "Results\\prediction_results\\sample_test_1_photo_23_2026-12-08_17-45-25.jpg.png"
+    },
+    {
+      "filename": "photo_27_2026-12-08_17-45-25.jpg",
+      "actual_label": "Healthy",
+      "predicted_label": "Healthy",
+      "confidence_pct": 97.01,
+      "prob_unhealthy": 0.0299,
+      "correct": true,
+      "image_path": "Results\\prediction_results\\sample_test_2_photo_27_2026-12-08_17-45-25.jpg.png"
+    },
+    {
+      "filename": "photo_34_2026-12-08_17-45-25.jpg",
+      "actual_label": "Healthy",
+      "predicted_label": "Healthy",
+      "confidence_pct": 94.79,
+      "prob_unhealthy": 0.0521,
+      "correct": true,
+      "image_path": "Results\\prediction_results\\sample_test_3_photo_34_2026-12-08_17-45-25.jpg.png"
+    },
+    {
+      "filename": "photo_4_2026-12-08_17-45-24.jpg",
+      "actual_label": "Unhealthy",
+      "predicted_label": "Healthy",
+      "confidence_pct": 83.95,
+      "prob_unhealthy": 0.1605,
+      "correct": false,
+      "image_path": "Results\\prediction_results\\sample_test_4_photo_4_2026-12-08_17-45-24.jpg.png"
+    },
+    {
+      "filename": "photo_6_2026-12-08_17-45-24.jpg",
+      "actual_label": "Unhealthy",
+      "predicted_label": "Unhealthy",
+      "confidence_pct": 73.85,
+      "prob_unhealthy": 0.7385,
+      "correct": true,
+      "image_path": "Results\\prediction_results\\sample_test_5_photo_6_2026-12-08_17-45-24.jpg.png"
+    },
+    {
+      "filename": "photo_7_2026-12-08_17-45-24.jpg",
+      "actual_label": "Unhealthy",
+      "predicted_label": "Healthy",
+      "confidence_pct": 73.12,
+      "prob_unhealthy": 0.2688,
+      "correct": false,
+      "image_path": "Results\\prediction_results\\sample_test_6_photo_7_2026-12-08_17-45-24.jpg.png"
+    }
+  ]
+}
